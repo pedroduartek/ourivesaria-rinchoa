@@ -13,8 +13,8 @@ export const siteConfig = {
     foundingLabel: 'Desde junho de 1998',
     telephone: '+351 219 164 630',
     telephoneHref: 'tel:+351219164630',
-    whatsapp: '+351 910 707 091',
-    whatsappHref: 'https://wa.me/351910707091',
+    whatsapp: '+351 961 417 152',
+    whatsappHref: 'https://wa.me/351961417152',
     email: 'geral@ourivesariarinchoa.pt',
     emailHref: 'mailto:geral@ourivesariarinchoa.pt',
     address: {
