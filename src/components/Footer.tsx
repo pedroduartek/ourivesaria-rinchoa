@@ -66,6 +66,17 @@ export function Footer() {
             </ul>
           </div>
         </div>
+        <p className="mt-10 border-t border-bronze/10 pt-6 text-center text-xs text-slate-500 sm:text-right">
+          {siteContent.footer.credit.prefix}{' '}
+          <a
+            className="transition hover:text-forest"
+            href={siteContent.footer.credit.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {siteContent.footer.credit.label}
+          </a>
+        </p>
       </div>
     </footer>
   )

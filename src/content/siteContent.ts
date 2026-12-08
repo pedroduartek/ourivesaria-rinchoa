@@ -592,5 +592,10 @@ export const siteContent = {
     contactsTitle: 'Contactos',
     description:
       'Joalharia, alianças e relojoaria com atendimento presencial na Rinchoa desde junho de 1998.',
+    credit: {
+      prefix: 'Feito por',
+      label: 'pedroduartek',
+      href: 'https://www.pedroduartek.com',
+    },
   },
 } as const
