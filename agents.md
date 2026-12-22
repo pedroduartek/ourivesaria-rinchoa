@@ -9,7 +9,7 @@
 ## Chosen Stack
 
 - React 19 with TypeScript.
-- Vite 7 for development and builds.
+- Vite 8 for development and builds.
 - Tailwind CSS 4 through the official Vite plugin.
 - React Router for SPA navigation.
 - Vitest, Testing Library, jest-axe, and V8 coverage for tests.
