@@ -6,17 +6,20 @@ on:
   pull_request:
     branches: [master]
 
+permissions:
+  contents: read
+
 jobs:
   lighthouse-desktop:
     name: Lighthouse (Desktop)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies
@@ -29,7 +32,7 @@ jobs:
         run: npm run build
 
       - name: Run Lighthouse CI (Desktop)
-        uses: treosh/lighthouse-ci-action@v11
+        uses: treosh/lighthouse-ci-action@v13
         with:
           uploadArtifacts: true
           artifactName: lighthouse-results-desktop
@@ -40,12 +43,12 @@ jobs:
     name: Lighthouse (Mobile)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies
@@ -58,7 +61,7 @@ jobs:
         run: npm run build
 
       - name: Run Lighthouse CI (Mobile)
-        uses: treosh/lighthouse-ci-action@v11
+        uses: treosh/lighthouse-ci-action@v13
         with:
           uploadArtifacts: true
           artifactName: lighthouse-results-mobile
