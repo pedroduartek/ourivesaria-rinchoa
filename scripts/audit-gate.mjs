@@ -17,22 +17,7 @@
 import { execFileSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
 
-const allowlist = [
-  {
-    id: 'GHSA-qwww-vcr4-c8h2',
-    package: 'react-router',
-    reason:
-      'RSC Mode CSRF Bypass. This site is a client-only SPA: it uses BrowserRouter with Routes/Route/Link and no React Server Components, no server actions and no router loaders/actions, so the vulnerable path is unreachable. Affected range 7.12.0-8.2.0 has no patched release; npm only offers a downgrade to 7.11.0, which would drop unrelated fixes.',
-    reviewBy: '2026-10-31',
-  },
-  {
-    id: 'GHSA-mh99-v99m-4gvg',
-    package: 'brace-expansion',
-    reason:
-      'Out-of-memory DoS on maliciously crafted glob patterns. It arrives only through eslint-plugin-jsx-a11y -> minimatch, so it runs in lint tooling over this repo own globs, never in the shipped site and never on attacker input. Every line up to 5.0.7 is affected and 5.0.8 changed the export shape, which breaks the minimatch v3 that @eslint/config-array depends on (verified: ESLint dies with "expand is not a function"). npm only offers a downgrade of eslint-plugin-jsx-a11y.',
-    reviewBy: '2026-10-31',
-  },
-]
+const allowlist = []
 
 function loadReport(argPath) {
   if (argPath) {
