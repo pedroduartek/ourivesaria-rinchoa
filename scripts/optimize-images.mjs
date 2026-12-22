@@ -31,12 +31,6 @@ const images = [
     quality: 78,
   },
   {
-    input: 'assets/source-images/gravacao_aliancas_2.jpg',
-    output: 'public/images/gravacao_aliancas_2.webp',
-    widths: [800, 1600],
-    quality: 80,
-  },
-  {
     input: 'assets/source-images/big_watch_to_repare.jpg',
     output: 'public/images/big_watch_to_repare.webp',
     widths: [320, 480, 700, 1400],
